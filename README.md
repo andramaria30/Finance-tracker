@@ -21,13 +21,16 @@ Data is stored in the browser via `localStorage`, so the app works fully offline
 
 ## 2. Project Structure
 
-The project lives in a single `index.html` file, organized into three blocks:
+## 2. Project Structure
 
-| Block | Role |
+| File | Role |
 |---|---|
-| `<style>` | CSS-variable-based design system, themes and layout |
-| `<body>` | Semantic structure: header, form, table, balance, modal |
-| `<script>` | All application logic, grouped into logical modules (section 5) |
+| `index.html` | Application structure |
+| `style.css` | Styling, responsive design and themes |
+| `script.js` | Application logic and functionality |
+| `finance.html` | Initial application version |
+| `finance-darkmode.html` | Previous version with dark mode |
+| `README.md` | Technical documentation |
 
 ## 3. CSS Architecture
 
@@ -192,14 +195,14 @@ The model is unidirectional: **state → persistence → rendering**.
 - **`alert()` messages** could be replaced with friendlier inline error messages.
 - **`keypress` is deprecated;** `keydown` is recommended.
 - **Currency** is hardcoded to `$`; it could become a setting using `Intl.NumberFormat`.
-- **Organization:** the code could be split into ES module files (`storage.js`, `theme.js`, `ui.js`, `main.js`) and the CSS moved into its own file.
+- **Organization:** HTML, CSS and JavaScript are separated into dedicated files. The JavaScript code could be further organized into ES modules (`storage.js`, `theme.js`, `ui.js`, `main.js`).
 - **New features:** categories, date filtering, charts, CSV export.
 - **Accessibility:** add `aria-label` to icon-only buttons, `<label>` elements for inputs, and a focus trap in the modal.
 
 ## 9. Running Locally
 
-1. Save the code as `index.html`.
-2. Open the file in any modern browser. No server, build step or installation is required.
+1. Keep `index.html`, `style.css` and `script.js` in the same folder.
+2. Open `index.html` in any modern browser. No server, build step or installation is required.
 
 ## 10. Portfolio Summary
 
